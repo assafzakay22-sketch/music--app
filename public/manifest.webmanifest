@@ -1,0 +1,17 @@
+{
+  "name": "PulsePlay — Music & Video Player",
+  "short_name": "PulsePlay",
+  "description": "Play local and streamed music and videos on Web and Android",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
